@@ -1,7 +1,7 @@
 "use client";
 import {useEffect,useState} from "react";
 import {motion, useReducedMotion, useScroll, useSpring} from "framer-motion";
-import {ArrowDown,ArrowUpRight,BriefcaseBusiness,GraduationCap,Folder,Award,BookOpen,Mail,Github,Linkedin,Instagram,Menu,X,ChevronLeft,ChevronRight,Send,ExternalLink} from "lucide-react";
+import {ArrowDown,ArrowUpRight,BriefcaseBusiness,GraduationCap,Folder,Award,BookOpen,Mail,Github,Linkedin,Instagram,Menu,X,ChevronLeft,ChevronRight,Send,ExternalLink,Music2} from "lucide-react";
 
 const nav=[["Home","#home"],["About","#about"],["Portfolio","#portfolio"],["Contact","#contact"]];
 const email="dianrusdiana1708@gmail.com";
