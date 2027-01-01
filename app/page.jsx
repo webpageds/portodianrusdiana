@@ -19,7 +19,7 @@ const skills = [
   { title:"Digital Development", detail:"Digital systems, process improvement, and product thinking.", icon:Code2 },
   { title:"Creative Communication", detail:"Visual direction, content, presentation, and digital storytelling.", icon:Sparkles },
 ];
-const nav = [["About","#about"],["Expertise","#expertise"],["Projects","#projects"],["Journey","#journey"],["Contact","#contact"]];
+const nav = [["About","#about"],["Expertise","#expertise"],["Projects","#projects"],["Experience","#journey"],["Achievements","#achievements"],["Contact","#contact"]];
 const bio = [
   "Saya adalah Dian Rusdiana, seorang mahasiswa Akuntansi sekaligus praktisi di bidang Accounting & Finance yang memiliki ketertarikan pada pengembangan teknologi, digitalisasi bisnis, dan inovasi.",
   "Saya percaya bahwa akuntansi bukan sekadar angka dan laporan keuangan, tetapi juga tentang bagaimana data diolah menjadi informasi yang bernilai untuk mendukung pengambilan keputusan.",
@@ -100,12 +100,74 @@ export default function Home() {
     </section>
 
     <section className="experience-section" id="journey"><div className="section-wrap">
-      <Reveal><div className="section-kicker">04 / EXPERIENCE & EDUCATION</div></Reveal>
-      <div className="two-col experience-grid"><Reveal><h2 className="section-heading">Learning.<br/><span>Doing.</span><br/>Evolving.</h2></Reveal><div className="timeline">
-        <Reveal delay={.08}><div className="timeline-item"><div className="timeline-icon"><BriefcaseBusiness size={17}/></div><div><span className="timeline-label">PROFESSIONAL EXPERIENCE</span><h3>Accounting & Finance</h3><p>Educourse.id</p><small>Finance operations, financial administration, reporting, and process coordination.</small></div></div></Reveal>
-        <Reveal delay={.16}><div className="timeline-item"><div className="timeline-icon"><GraduationCap size={18}/></div><div><span className="timeline-label">EDUCATION</span><h3>Bachelor of Accounting</h3><p>Universitas Pamulang — PSDKU Serang</p><small>Accounting, financial analysis, and academic research.</small></div></div></Reveal>
-        <Reveal delay={.24}><div className="timeline-item"><div className="timeline-icon"><Sparkles size={17}/></div><div><span className="timeline-label">CONTINUOUS DEVELOPMENT</span><h3>Beyond the Discipline</h3><p>Technology, digital systems, and creative exploration</p><small>Learning through building, testing, and improving.</small></div></div></Reveal>
-      </div></div>
+      <Reveal><div className="section-kicker">04 / PROFESSIONAL EXPERIENCE</div></Reveal>
+      <Reveal><h2 className="section-heading">Experience that<br/><span>builds perspective.</span></h2></Reveal>
+      <div className="resume-list">
+        <article className="resume-entry"><div className="resume-date">MAY 2026 — PRESENT</div><div><span className="timeline-label">ACCOUNTING & FINANCE · WORK</span><h3>PT. Maleo Edukasi Teknologi</h3><p>Menjalankan pekerjaan di bidang Accounting & Finance.</p></div></article>
+        <article className="resume-entry"><div className="resume-date">AUG — DEC 2025</div><div><span className="timeline-label">MAGANG BERDAMPAK</span><h3>PT. Maleo Edukasi Teknologi</h3><p>Mengelola kas kecil dan kas besar, melakukan rekap serta pengecekan saldo, dan input data ke Accurate. Menyusun serta menyesuaikan laporan keuangan, memperbarui payment pada sistem Eduschool, dan menyiapkan dokumen seperti invoice, BAST, RAB, serta evidence recheck.</p></div></article>
+        <article className="resume-entry"><div className="resume-date">JAN 2025 — PRESENT</div><div><span className="timeline-label">SOCIAL MEDIA ADMIN</span><h3>Akuntansi UNPAM Serang</h3><p>Mengelola konten Instagram dan TikTok, membuat desain publikasi, memantau insight dan engagement, serta berkoordinasi dengan tim dan dosen untuk publikasi kegiatan program studi.</p></div></article>
+        <article className="resume-entry"><div className="resume-date">FEB 2025</div><div><span className="timeline-label">INSTAGRAM ADMIN</span><h3>Skuyind.id</h3><p>Membuat dan menjadwalkan konten Instagram, mendesain materi promosi dan publikasi kegiatan, serta mengelola interaksi audiens.</p></div></article>
+        <article className="resume-entry"><div className="resume-date">JAN — DEC 2024</div><div><span className="timeline-label">SECRETARY</span><h3>Alang Institute</h3><p>Mengelola surat-menyurat dan dokumen, menyusun notulen rapat, mengoordinasikan komunikasi internal dan eksternal, serta menyiapkan arsip dan laporan administrasi.</p></div></article>
+        <article className="resume-entry"><div className="resume-date">JUL — SEP 2022</div><div><span className="timeline-label">INTERNSHIP · FINANCE DIVISION</span><h3>PT. Krakatau Information Technology</h3><p>Mengarsipkan invoice, nota, dan bukti pembayaran; memeriksa kelengkapan dokumen; berkoordinasi terkait kebutuhan pembayaran; serta membantu proses reimbursement karyawan.</p></div></article>
+      </div>
+    </div></section>
+
+    <section className="content-section section-wrap resume-section" id="achievements">
+      <Reveal><div className="section-kicker">05 / EDUCATION, LEADERSHIP & ACHIEVEMENTS</div></Reveal>
+      <div className="resume-columns">
+        <div><h2 className="section-heading">Education &<br/><span>leadership.</span></h2>
+          <div className="resume-subsection"><h3>Education</h3>
+            <div className="simple-entry"><b>Universitas Pamulang</b><span>2023 — Present</span><p>S1 Akuntansi</p></div>
+            <div className="simple-entry"><b>SMKN 8 Pandeglang</b><span>2020 — 2023</span><p>Jurusan Akuntansi</p></div>
+            <div className="simple-entry"><b>SMPN 2 Mandalawangi</b><span>2017 — 2020</span></div>
+            <div className="simple-entry"><b>MI Darul Huda Pasirkaweni</b><span>2011 — 2017</span></div>
+          </div>
+          <div className="resume-subsection"><h3>Organization & leadership</h3>
+            <div className="simple-entry"><b>Ketua Umum Himpunan Mahasiswa Akuntansi</b><span>2025 — 2026</span></div>
+            <div className="simple-entry"><b>Ketua Divisi Humas Himpunan Mahasiswa Akuntansi</b><span>2024 — 2025</span></div>
+            <div className="simple-entry"><b>Ketua OSIS SMKN 8 Pandeglang</b><span>2021 — 2022</span></div>
+            <div className="simple-entry"><b>Pramuka, Paskibra, dan organisasi sekolah</b><span>2019 — 2022</span><p>Anggota Dewan Penggalang, Dewan Ambalan, Paskibra Wisakra, dan Paskibra Kecamatan Mandalawangi.</p></div>
+          </div>
+        </div>
+        <div><h2 className="section-heading">Recognition &<br/><span>contribution.</span></h2>
+          <div className="resume-subsection"><h3>Selected achievements</h3>
+            <ul className="achievement-list">
+              <li><b>Juara 1</b> — Lomba Film Pendek Tingkat Provinsi <span>2022</span></li>
+              <li><b>Penulis Terbaik</b> — Cipta Puisi Tingkat Nasional <span>2022</span></li>
+              <li><b>Penerima Manfaat</b> — Beasiswa Aktivis Muda <span>2022</span></li>
+              <li><b>10 Besar Finalis</b> — Public Speaking FKUB <span>2022</span></li>
+              <li><b>Juara 3</b> — Lomba Cerdas Cermat Andalusia UNPAM Serang <span>2024</span></li>
+              <li><b>Pemenang</b> — Challenge Lomba Video Public Speaking <span>2024</span></li>
+              <li><b>10 Besar</b> — Lomba Poster Accfest <span>2024</span></li>
+            </ul>
+          </div>
+          <div className="resume-subsection"><h3>Community projects</h3>
+            <div className="simple-entry"><b>Pengenalan Green Accounting dan Gaya Hidup Peduli Lingkungan pada Generasi Z</b><span>27 Mei 2024</span><p>PMKM Program Studi Akuntansi — SMAN 1 Tirtayasa.</p></div>
+            <div className="simple-entry"><b>Pemberdayaan Masyarakat Pesisir Sawah Luhur melalui Limbah Cangkang Kerang</b><span>2025</span><p>PKM Hibah BIMA — mendorong keberlanjutan ekonomi dan lingkungan.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section className="expertise-section" id="publications"><div className="section-wrap content-section">
+      <Reveal><div className="section-kicker">06 / PUBLICATIONS & CREATIVE WORKS</div></Reveal>
+      <div className="resume-columns">
+        <div><h2 className="section-heading">Research &<br/><span>publications.</span></h2>
+          <div className="resume-subsection">
+            <div className="simple-entry"><b>Pengabdian Mahasiswa kepada Masyarakat: Pengenalan Green Accounting dan Gaya Hidup Peduli Lingkungan pada Generasi Z di SMAN 1 Tirtayasa</b><span>Jurnal · 01 Jan 2025</span></div>
+            <div className="simple-entry"><b>Pemberdayaan Masyarakat Pesisir Sawah Luhur melalui Limbah Cangkang Kerang: Upaya Mendorong Keberlanjutan Ekonomi dan Lingkungan</b><span>Jurnal · 29 Apr 2026</span></div>
+            <div className="simple-entry"><b>Ketua Pelaksana Pagelaran Bazar dan Seni Mahasiswa Akuntansi UNPAM Serang Sukses Terlaksana</b><span>Berita · 29 Jun 2024</span></div>
+            <div className="simple-entry"><b>LPPM UNPAM Gelar Monev Hibah Perdana Bidang PKM</b><span>Berita · 17 Sep 2025</span></div>
+          </div>
+        </div>
+        <div><h2 className="section-heading">Creative<br/><span>works.</span></h2>
+          <div className="resume-subsection">
+            <div className="simple-entry"><b>History of Wikriya</b><span>Buku · 2021</span><p>Diterbitkan saat menempuh pendidikan di SMKN 8 Pandeglang.</p></div>
+            <div className="simple-entry"><b>Pasti Berlalu Pasti Merdeka</b><span>Cipta puisi · 2022</span><p>Diterbitkan oleh Jejak Publisher.</p></div>
+            <div className="simple-entry"><b>BSD Berjuang Sampai Dapat</b><span>Buku cetak</span></div>
+          </div>
+        </div>
+      </div>
     </div></section>
 
     <section className="contact-section section-wrap" id="contact">
