@@ -98,3 +98,53 @@
  .resume-columns{grid-template-columns:1fr;gap:55px}
  .resume-entry h3{font-size:17px}
 }
+
+
+/* Motion and reading-flow refinements */
+html{scroll-behavior:smooth;scroll-padding-top:104px}
+body{
+  background:
+    radial-gradient(ellipse at 78% 7%,rgba(45,76,119,.11),transparent 30rem),
+    radial-gradient(ellipse at 8% 48%,rgba(35,54,81,.08),transparent 34rem),
+    var(--bg);
+}
+.site-header{transition:background .3s ease,border-color .3s ease}
+.desktop-nav a{position:relative;padding:9px 0}
+.desktop-nav a::after{
+  content:"";position:absolute;left:0;right:100%;bottom:1px;height:1px;
+  background:var(--blue);transition:right .28s ease;
+}
+.desktop-nav a:hover::after{right:0}
+.menu-toggle{cursor:pointer;transition:color .2s,transform .2s}
+.menu-toggle:hover{color:var(--blue);transform:rotate(5deg)}
+.mobile-nav a{padding:7px 0;border-bottom:1px solid var(--line)}
+.hero-copy{position:relative;z-index:2}
+.hero-portrait{will-change:transform}
+.portrait-image{transition:filter .5s ease,transform .8s cubic-bezier(.2,.75,.25,1)}
+.hero-portrait:hover .portrait-image{transform:translateY(-5px);filter:drop-shadow(0 30px 42px rgba(0,0,0,.3))}
+.skill-card,.project-visual,.resume-entry,.simple-entry{will-change:transform}
+.project-row{transition:border-color .35s ease}
+.project-row:hover{border-color:rgba(145,186,255,.38)}
+.project-info h3{transition:color .3s ease}
+.project-row:hover .project-info h3{color:var(--blue)}
+.resume-entry{transition:padding-left .3s ease,border-color .3s ease}
+.resume-entry:hover{padding-left:8px;border-color:rgba(145,186,255,.38)}
+.resume-entry:hover h3{color:var(--blue)}
+.simple-entry{transition:transform .25s ease}
+.simple-entry:hover{transform:translateX(4px)}
+.achievement-list li{transition:padding-left .25s ease,color .25s ease}
+.achievement-list li:hover{padding-left:6px;color:#fff}
+.button:focus-visible,.text-link:focus-visible,.desktop-nav a:focus-visible,
+.mobile-nav a:focus-visible,.contact-socials a:focus-visible{
+  outline:2px solid var(--blue);outline-offset:5px;
+}
+::selection{background:#91baff;color:#07101e}
+@media(max-width:900px){
+  .desktop-nav{display:none}
+  .hero-portrait:hover .portrait-image{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .portrait-image,.resume-entry,.simple-entry,.achievement-list li,
+  .desktop-nav a::after{transition:none!important}
+}
