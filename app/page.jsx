@@ -5,7 +5,7 @@ import {ArrowDown,ArrowUpRight,BriefcaseBusiness,GraduationCap,Folder,Award,Book
 
 const nav=[["Home","#home"],["About","#about"],["Portfolio","#portfolio"],["Contact","#contact"]];
 const email="dianrusdiana1708@gmail.com";
-const links=[["LinkedIn","https://www.linkedin.com/in/dian-rusdiana-a84b1a279/",Linkedin],["GitHub","https://github.com/webpageds",Github],["Instagram","https://www.instagram.com/dianrusdiana__?utm_source=qr",Instagram],["Email","mailto:"+email,Mail]];
+const links=[["LinkedIn","https://www.linkedin.com/in/dian-rusdiana-a84b1a279/",Linkedin],["GitHub","https://github.com/webpageds",Github],["Instagram","https://www.instagram.com/dianrusdiana__?utm_source=qr",Instagram],["TikTok","https://vt.tiktok.com/YSJXUa1vAs/",Music2],["Email","mailto:"+email,Mail]];
 const education=[["2023 — PRESENT","Universitas Pamulang","S1 Akuntansi","https://raw.githubusercontent.com/webpageds/portodianrusdiana/main/EDUCATION/Logo%20Universitas%20Pamulang.png"],["2020 — 2023","SMKN 8 Pandeglang","Akuntansi","https://raw.githubusercontent.com/webpageds/portodianrusdiana/main/EDUCATION/logo%20smkn%208%20pandeglang.png"],["2017 — 2020","SMPN 2 Mandalawangi","","https://raw.githubusercontent.com/webpageds/portodianrusdiana/main/EDUCATION/smpn%202%20mandalawangi%20logo.png"],["2011 — 2017","MI Darul Huda Pasirkaweni","","https://raw.githubusercontent.com/webpageds/portodianrusdiana/main/EDUCATION/mis%20darul%20huda%20pasirkaweni.png"]];
 const experience=[
 ["MAY 2026 — NOV 2026","PT. Maleo Edukasi Teknologi","Accounting & Finance","Menjalankan pekerjaan di bidang Accounting & Finance.","https://raw.githubusercontent.com/webpageds/portodianrusdiana/main/EXPERIENCE/Pt.%20Maleo%20Edukasi%20Teknologi.png"],
