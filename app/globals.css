@@ -256,3 +256,34 @@
 .creative-reel-embed-card .creative-reel-title{display:block;min-height:38px}
 @media(max-width:900px){.creative-reel-embeds{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.creative-reel-embeds{grid-template-columns:1fr 1fr;gap:10px}.creative-inline-player{padding-bottom:145%}.creative-reel-embed-card{padding:8px}.creative-reel-embed-card .creative-reel-title{font-size:10px;min-height:34px}}
+
+
+/* Hero background: use Dian's uploaded portfolio artwork */
+.mountain-intro{
+  background-image:
+    linear-gradient(180deg,rgba(5,12,22,.12) 0%,rgba(5,12,22,.08) 48%,rgba(5,12,22,.48) 100%),
+    url("/Background%20Portofolio.png") !important;
+  background-size:cover !important;
+  background-position:center center !important;
+  background-repeat:no-repeat !important;
+  background-color:#071321 !important;
+}
+.mountain-intro .mountain-sky,
+.mountain-intro .mountain-back,
+.mountain-intro .mountain-front,
+.mountain-intro .mountain-cloud,
+.mountain-intro .forest,
+.mountain-intro .intro-person{
+  display:none !important;
+}
+.mountain-intro .intro-vignette{
+  background:linear-gradient(180deg,rgba(3,9,17,.16),transparent 24%,transparent 58%,rgba(3,9,17,.56)),
+             linear-gradient(90deg,rgba(3,9,17,.10),transparent 24%,transparent 76%,rgba(3,9,17,.10)) !important;
+}
+@media(max-width:700px){
+  .mountain-intro{
+    background-position:58% center !important;
+    min-height:620px;
+    height:92svh;
+  }
+}
