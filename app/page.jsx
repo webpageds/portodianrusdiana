@@ -35,7 +35,7 @@ function Portrait() {
   const [failed,setFailed] = useState(false);
   return <div className="portrait-frame">
     <div className="portrait-glow"/>
-    {!failed ? <img className="portrait-image" src="/images/profile.jpg" alt="Portrait of Dian Rusdiana" onError={()=>setFailed(true)}/> : <div className="portrait-placeholder"><span>D<span>.</span></span><small>YOUR PORTRAIT GOES HERE</small></div>}
+    {!failed ? <img className="portrait-image" src="/images/profile.png" alt="Portrait of Dian Rusdiana" onError={()=>setFailed(true)}/> : <div className="portrait-placeholder"><span>D<span>.</span></span><small>YOUR PORTRAIT GOES HERE</small></div>}
     <div className="portrait-caption"><span>DIAN RUSDIANA</span><span>ACCOUNTING / TECHNOLOGY / CREATIVE</span></div>
     <div className="portrait-index">DR — 2027</div>
   </div>;
