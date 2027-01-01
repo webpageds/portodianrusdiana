@@ -87,3 +87,13 @@
 .ref-journey .education-copy h4{font-size:13px;line-height:1.35;letter-spacing:-.02em;margin:5px 0 3px;color:#f0f4fb}
 .ref-journey .education-copy p{font-size:9px;line-height:1.5;color:#a6b4c8;margin:0}
 @media(max-width:600px){.ref-journey .ref-education-item{grid-template-columns:25px 40px minmax(0,1fr);column-gap:10px;min-height:82px;padding:15px 0}.education-index{width:23px;height:23px;font-size:7px}.education-logo{width:38px;height:38px}.ref-journey .education-copy h4{font-size:12px}.ref-journey .education-copy small{font-size:6px}}
+
+/* Final alignment pass: keep number, logo and details on one row */
+.ref-journey .ref-timeline.ref-education-item{display:grid!important;grid-template-columns:30px 46px minmax(0,1fr)!important;grid-template-rows:auto!important;align-items:center!important;gap:0 14px!important;padding:20px 0 20px 0!important;margin:0 0 0 7px!important;min-height:104px!important}
+.ref-journey .ref-education-item>.education-index{grid-column:1!important;grid-row:1!important;align-self:start!important;margin-top:1px}
+.ref-journey .ref-education-item>.education-logo{grid-column:2!important;grid-row:1!important;width:46px!important;height:46px!important;min-width:46px!important;align-self:start!important;margin:0!important}
+.ref-journey .ref-education-item>.education-copy{grid-column:3!important;grid-row:1!important;align-self:center!important;display:flex!important;flex-direction:column!important;min-width:0!important}
+.ref-journey .ref-education-item .education-logo img{width:100%!important;height:100%!important;max-width:100%!important;object-fit:contain!important;display:block!important}
+.ref-journey .ref-education-item .education-copy h4{margin:5px 0 3px!important;font-size:14px!important;line-height:1.35!important}
+.ref-journey .ref-education-item .education-copy p{margin:0!important;font-size:10px!important}
+@media(max-width:600px){.ref-journey .ref-timeline.ref-education-item{grid-template-columns:25px 40px minmax(0,1fr)!important;gap:0 10px!important;min-height:88px!important;padding:15px 0!important}.ref-journey .ref-education-item>.education-logo{width:40px!important;height:40px!important;min-width:40px!important}.ref-journey .ref-education-item .education-copy h4{font-size:12px!important;overflow-wrap:anywhere}.ref-journey .ref-education-item .education-copy small{font-size:7px!important}}
