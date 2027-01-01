@@ -97,3 +97,20 @@
 .ref-journey .ref-education-item .education-copy h4{margin:5px 0 3px!important;font-size:14px!important;line-height:1.35!important}
 .ref-journey .ref-education-item .education-copy p{margin:0!important;font-size:10px!important}
 @media(max-width:600px){.ref-journey .ref-timeline.ref-education-item{grid-template-columns:25px 40px minmax(0,1fr)!important;gap:0 10px!important;min-height:88px!important;padding:15px 0!important}.ref-journey .ref-education-item>.education-logo{width:40px!important;height:40px!important;min-width:40px!important}.ref-journey .ref-education-item .education-copy h4{font-size:12px!important;overflow-wrap:anywhere}.ref-journey .ref-education-item .education-copy small{font-size:7px!important}}
+
+/* Education logos: equal sizing, transparent presentation */
+.ref-journey .ref-education-item>.education-logo{
+  width:48px!important;height:48px!important;min-width:48px!important;
+  padding:0!important;border:0!important;border-radius:0!important;
+  background:transparent!important;box-shadow:none!important;overflow:visible!important;
+}
+.ref-journey .ref-education-item .education-logo img{
+  display:block!important;width:48px!important;height:48px!important;
+  max-width:48px!important;max-height:48px!important;
+  object-fit:contain!important;object-position:center!important;
+  border-radius:0!important;background:transparent!important;
+}
+@media(max-width:600px){
+ .ref-journey .ref-education-item>.education-logo{width:42px!important;height:42px!important;min-width:42px!important}
+ .ref-journey .ref-education-item .education-logo img{width:42px!important;height:42px!important;max-width:42px!important;max-height:42px!important}
+}
