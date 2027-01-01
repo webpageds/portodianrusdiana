@@ -75,3 +75,26 @@
   .hero-portrait{height:360px}
   .portrait-frame{width:min(100%,285px);height:350px}
 }
+
+
+/* CV sections */
+.resume-list{margin-top:48px;border-top:1px solid var(--line)}
+.resume-entry{display:grid;grid-template-columns:190px 1fr;gap:32px;padding:25px 0;border-bottom:1px solid var(--line)}
+.resume-date{font:9px 'DM Mono',monospace;letter-spacing:.08em;color:var(--blue);padding-top:3px}
+.resume-entry h3{font-size:19px;letter-spacing:-.04em;margin:8px 0}
+.resume-entry p,.simple-entry p{font-size:11px;line-height:1.85;color:#929baa;margin:5px 0 0}
+.resume-columns{display:grid;grid-template-columns:1fr 1fr;gap:65px;margin-top:45px}
+.resume-subsection{margin-top:40px;border-top:1px solid var(--line);padding-top:18px}
+.resume-subsection h3{font:10px 'DM Mono',monospace;letter-spacing:.13em;color:var(--blue);text-transform:uppercase;margin:0 0 18px}
+.simple-entry{padding:0 0 18px;margin-bottom:17px;border-bottom:1px solid rgba(222,231,245,.08)}
+.simple-entry b{display:block;font-size:12px;line-height:1.65;font-weight:600;color:#e6eaf1}
+.simple-entry>span{display:block;font:8px 'DM Mono',monospace;letter-spacing:.05em;color:#8190a5;margin-top:5px}
+.achievement-list{list-style:none;padding:0;margin:0}
+.achievement-list li{font-size:11px;line-height:1.75;color:#c3cad5;padding:12px 0;border-bottom:1px solid rgba(222,231,245,.08)}
+.achievement-list li b{color:#f2f4f8;font-weight:600}
+.achievement-list li span{display:block;font:8px 'DM Mono',monospace;color:var(--blue);margin-top:4px}
+@media(max-width:700px){
+ .resume-entry{grid-template-columns:1fr;gap:9px}
+ .resume-columns{grid-template-columns:1fr;gap:55px}
+ .resume-entry h3{font-size:17px}
+}
