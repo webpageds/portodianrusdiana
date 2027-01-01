@@ -21,3 +21,4 @@ Open `public/images/README.md` for the exact filenames and upload locations:
 - `public/images/projects/creative-digital.png`
 
 The site includes tasteful fallbacks until images are added. Only upload public-safe project imagery; never expose confidential financial or personal data.
+Portfolio deployment update - 2027
