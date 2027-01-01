@@ -19,7 +19,7 @@ const skills = [
   { title:"Digital Development", detail:"Digital systems, process improvement, and product thinking.", icon:Code2 },
   { title:"Creative Communication", detail:"Visual direction, content, presentation, and digital storytelling.", icon:Sparkles },
 ];
-const nav = [["About","#about"],["Expertise","#expertise"],["Projects","#projects"],["Experience","#journey"],["Achievements","#achievements"],["Contact","#contact"]];
+const nav = [["About","#about"],["Expertise","#expertise"],["Projects","#projects"],["Experience","#journey"],["Achievements","#achievements"],["Publications","#publications"],["Contact","#contact"]];
 const bio = [
   "Saya adalah Dian Rusdiana, seorang mahasiswa Akuntansi sekaligus praktisi di bidang Accounting & Finance yang memiliki ketertarikan pada pengembangan teknologi, digitalisasi bisnis, dan inovasi.",
   "Saya percaya bahwa akuntansi bukan sekadar angka dan laporan keuangan, tetapi juga tentang bagaimana data diolah menjadi informasi yang bernilai untuk mendukung pengambilan keputusan.",
@@ -29,7 +29,13 @@ const bio = [
 
 function Reveal({children,delay=0,className=""}) {
   const reduce = useReducedMotion();
-  return <motion.div className={className} initial={reduce?false:{opacity:0,y:28,filter:"blur(8px)"}} whileInView={{opacity:1,y:0,filter:"blur(0px)"}} viewport={{once:true,amount:.16}} transition={{duration:reduce?0:.85,delay:reduce?0:delay,ease:[.22,1,.36,1]}}>{children}</motion.div>;
+  return <motion.div className={className}
+    initial={reduce?false:{opacity:0,y:22}}
+    whileInView={{opacity:1,y:0}}
+    viewport={{once:true,amount:.12,margin:"0px 0px -55px 0px"}}
+    transition={{duration:reduce?0:.72,delay:reduce?0:delay,ease:[.2,.75,.25,1]}}>
+    {children}
+  </motion.div>;
 }
 function Portrait() {
   const [failed,setFailed] = useState(false);
@@ -103,18 +109,18 @@ export default function Home() {
       <Reveal><div className="section-kicker">04 / PROFESSIONAL EXPERIENCE</div></Reveal>
       <Reveal><h2 className="section-heading">Experience that<br/><span>builds perspective.</span></h2></Reveal>
       <div className="resume-list">
-        <article className="resume-entry"><div className="resume-date">MAY 2026 — PRESENT</div><div><span className="timeline-label">ACCOUNTING & FINANCE · WORK</span><h3>PT. Maleo Edukasi Teknologi</h3><p>Menjalankan pekerjaan di bidang Accounting & Finance.</p></div></article>
-        <article className="resume-entry"><div className="resume-date">AUG — DEC 2025</div><div><span className="timeline-label">MAGANG BERDAMPAK</span><h3>PT. Maleo Edukasi Teknologi</h3><p>Mengelola kas kecil dan kas besar, melakukan rekap serta pengecekan saldo, dan input data ke Accurate. Menyusun serta menyesuaikan laporan keuangan, memperbarui payment pada sistem Eduschool, dan menyiapkan dokumen seperti invoice, BAST, RAB, serta evidence recheck.</p></div></article>
-        <article className="resume-entry"><div className="resume-date">JAN 2025 — PRESENT</div><div><span className="timeline-label">SOCIAL MEDIA ADMIN</span><h3>Akuntansi UNPAM Serang</h3><p>Mengelola konten Instagram dan TikTok, membuat desain publikasi, memantau insight dan engagement, serta berkoordinasi dengan tim dan dosen untuk publikasi kegiatan program studi.</p></div></article>
-        <article className="resume-entry"><div className="resume-date">FEB 2025</div><div><span className="timeline-label">INSTAGRAM ADMIN</span><h3>Skuyind.id</h3><p>Membuat dan menjadwalkan konten Instagram, mendesain materi promosi dan publikasi kegiatan, serta mengelola interaksi audiens.</p></div></article>
-        <article className="resume-entry"><div className="resume-date">JAN — DEC 2024</div><div><span className="timeline-label">SECRETARY</span><h3>Alang Institute</h3><p>Mengelola surat-menyurat dan dokumen, menyusun notulen rapat, mengoordinasikan komunikasi internal dan eksternal, serta menyiapkan arsip dan laporan administrasi.</p></div></article>
-        <article className="resume-entry"><div className="resume-date">JUL — SEP 2022</div><div><span className="timeline-label">INTERNSHIP · FINANCE DIVISION</span><h3>PT. Krakatau Information Technology</h3><p>Mengarsipkan invoice, nota, dan bukti pembayaran; memeriksa kelengkapan dokumen; berkoordinasi terkait kebutuhan pembayaran; serta membantu proses reimbursement karyawan.</p></div></article>
+        <Reveal><article className="resume-entry"><div className="resume-date">MAY 2026 — PRESENT</div><div><span className="timeline-label">ACCOUNTING & FINANCE · WORK</span><h3>PT. Maleo Edukasi Teknologi</h3><p>Menjalankan pekerjaan di bidang Accounting & Finance.</p></div></article></Reveal>
+        <Reveal delay={.06}><article className="resume-entry"><div className="resume-date">AUG — DEC 2025</div><div><span className="timeline-label">MAGANG BERDAMPAK</span><h3>PT. Maleo Edukasi Teknologi</h3><p>Mengelola kas kecil dan kas besar, melakukan rekap serta pengecekan saldo, dan input data ke Accurate. Menyusun serta menyesuaikan laporan keuangan, memperbarui payment pada sistem Eduschool, dan menyiapkan dokumen seperti invoice, BAST, RAB, serta evidence recheck.</p></div></article></Reveal>
+        <Reveal delay={.12}><article className="resume-entry"><div className="resume-date">JAN 2025 — PRESENT</div><div><span className="timeline-label">SOCIAL MEDIA ADMIN</span><h3>Akuntansi UNPAM Serang</h3><p>Mengelola konten Instagram dan TikTok, membuat desain publikasi, memantau insight dan engagement, serta berkoordinasi dengan tim dan dosen untuk publikasi kegiatan program studi.</p></div></article></Reveal>
+        <Reveal delay={.18}><article className="resume-entry"><div className="resume-date">FEB 2025</div><div><span className="timeline-label">INSTAGRAM ADMIN</span><h3>Skuyind.id</h3><p>Membuat dan menjadwalkan konten Instagram, mendesain materi promosi dan publikasi kegiatan, serta mengelola interaksi audiens.</p></div></article></Reveal>
+        <Reveal delay={.24}><article className="resume-entry"><div className="resume-date">JAN — DEC 2024</div><div><span className="timeline-label">SECRETARY</span><h3>Alang Institute</h3><p>Mengelola surat-menyurat dan dokumen, menyusun notulen rapat, mengoordinasikan komunikasi internal dan eksternal, serta menyiapkan arsip dan laporan administrasi.</p></div></article></Reveal>
+        <Reveal delay={.30}><article className="resume-entry"><div className="resume-date">JUL — SEP 2022</div><div><span className="timeline-label">INTERNSHIP · FINANCE DIVISION</span><h3>PT. Krakatau Information Technology</h3><p>Mengarsipkan invoice, nota, dan bukti pembayaran; memeriksa kelengkapan dokumen; berkoordinasi terkait kebutuhan pembayaran; serta membantu proses reimbursement karyawan.</p></div></article></Reveal>
       </div>
     </div></section>
 
     <section className="content-section section-wrap resume-section" id="achievements">
       <Reveal><div className="section-kicker">05 / EDUCATION, LEADERSHIP & ACHIEVEMENTS</div></Reveal>
-      <div className="resume-columns">
+      <Reveal><div className="resume-columns">
         <div><h2 className="section-heading">Education &<br/><span>leadership.</span></h2>
           <div className="resume-subsection"><h3>Education</h3>
             <div className="simple-entry"><b>Universitas Pamulang</b><span>2023 — Present</span><p>S1 Akuntansi</p></div>
@@ -146,7 +152,7 @@ export default function Home() {
             <div className="simple-entry"><b>Pemberdayaan Masyarakat Pesisir Sawah Luhur melalui Limbah Cangkang Kerang</b><span>2025</span><p>PKM Hibah BIMA — mendorong keberlanjutan ekonomi dan lingkungan.</p></div>
           </div>
         </div>
-      </div>
+      </div></Reveal>
     </section>
 
     <section className="expertise-section" id="publications"><div className="section-wrap content-section">
@@ -171,7 +177,7 @@ export default function Home() {
     </div></section>
 
     <section className="contact-section section-wrap" id="contact">
-      <Reveal><div className="section-kicker">05 / GET IN TOUCH</div></Reveal>
+      <Reveal><div className="section-kicker">07 / GET IN TOUCH</div></Reveal>
       <Reveal delay={.08}><h2>Have a good<br/>idea? <span>Let&apos;s make<br/>it happen.</span></h2></Reveal>
       <Reveal delay={.16}><div className="contact-bottom"><p>Terbuka untuk kolaborasi, diskusi, dan kesempatan profesional yang bermakna.</p><a className="button button-primary" href={"mailto:"+email}>SAY HELLO <ArrowUpRight size={16}/></a></div></Reveal>
       <div className="contact-socials"><a href={linkedin} target="_blank" rel="noreferrer"><Linkedin size={16}/> LINKEDIN <ExternalLink size={12}/></a><a href="https://github.com/webpageds" target="_blank" rel="noreferrer"><Github size={16}/> GITHUB <ExternalLink size={12}/></a><a href={"mailto:"+email}><Mail size={16}/> {email} <ExternalLink size={12}/></a></div>
