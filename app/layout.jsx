@@ -1,9 +1,13 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Dian Rusdiana — Personal Portfolio",
-  description: "Personal portfolio of Dian Rusdiana — Accounting, Finance, Technology, and Creative Projects.",
-  openGraph: { title: "Dian Rusdiana — Personal Portfolio", description: "Accounting • Finance • Technology • Creative", type: "website" },
+  title: "Dian Rusdiana — Accounting, Finance & Digital Technology",
+  description: "Portfolio Dian Rusdiana: Accounting & Finance, digital systems, research, technology, and creative projects.",
+  openGraph: {
+    title: "Dian Rusdiana — Personal Portfolio",
+    description: "Accounting & Finance | Technology | Creative",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }) {
