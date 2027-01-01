@@ -2,12 +2,7 @@
   "name": "dian-rusdiana-portfolio",
   "version": "1.0.0",
   "private": true,
-  "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
-  },
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start", "lint": "eslint" },
   "dependencies": {
     "framer-motion": "^12.23.12",
     "lucide-react": "^0.468.0",
