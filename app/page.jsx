@@ -34,10 +34,9 @@ function Reveal({children,delay=0,className=""}) {
 function Portrait() {
   const [failed,setFailed] = useState(false);
   return <div className="portrait-frame">
-    <div className="portrait-glow"/>
-    {!failed ? <img className="portrait-image" src="/images/profile.png" alt="Portrait of Dian Rusdiana" onError={()=>setFailed(true)}/> : <div className="portrait-placeholder"><span>D<span>.</span></span><small>YOUR PORTRAIT GOES HERE</small></div>}
-    <div className="portrait-caption"><span>DIAN RUSDIANA</span><span>ACCOUNTING / TECHNOLOGY / CREATIVE</span></div>
-    <div className="portrait-index">DR — 2027</div>
+    {!failed
+      ? <img className="portrait-image" src="/images/profile.png" alt="Dian Rusdiana" onError={()=>setFailed(true)}/>
+      : <div className="portrait-placeholder"><span>D.</span><small>DIAN RUSDIANA</small></div>}
   </div>;
 }
 function ProjectVisual({project}) {
@@ -72,7 +71,7 @@ export default function Home() {
           <motion.p className="hero-description" initial={{opacity:0}} animate={{opacity:1}} transition={{delay:.8,duration:.9}}>Saya Dian Rusdiana — menghubungkan perspektif Accounting & Finance dengan teknologi, riset, dan kreativitas untuk membangun solusi yang relevan.</motion.p>
           <motion.div className="hero-actions" initial={{opacity:0,y:14}} animate={{opacity:1,y:0}} transition={{delay:1}}><a className="button button-primary" href="#projects">EXPLORE SELECTED WORK <ArrowUpRight size={16}/></a><a className="text-link" href="#about">DISCOVER MY STORY <ArrowDown size={14}/></a></motion.div>
         </div>
-        <motion.div className="hero-portrait" initial={{opacity:0,scale:.94,y:18}} animate={{opacity:1,scale:1,y:0}} transition={{duration:1.15,delay:.35,ease:[.22,1,.36,1]}}><div className="orbit orbit-a"/><div className="orbit orbit-b"/><Portrait/><span className="floating-label label-top">01 / THINK CLEARLY</span><span className="floating-label label-bottom">02 / BUILD WITH PURPOSE</span></motion.div>
+        <motion.div className="hero-portrait" initial={{opacity:0,y:18}} animate={{opacity:1,y:0}} transition={{duration:1,delay:.35,ease:[.22,1,.36,1]}}><Portrait/></motion.div>
       </div>
       <div className="hero-foot"><span>BASED IN INDONESIA</span><span>SCROLL TO EXPLORE <ArrowDown size={13}/></span><span>PORTFOLIO — 2027</span></div>
     </section>
