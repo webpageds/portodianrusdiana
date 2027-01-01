@@ -11,5 +11,5 @@ export const metadata = {
 };
 
 export default function RootLayout({ children }) {
-  return <html lang="id"><head><link rel="preload" as="image" href="https://raw.githubusercontent.com/webpageds/portodianrusdiana/main/Background%20Portofolio.png" fetchPriority="high"/></head><body>{children}</body></html>;
+  return <html lang="id"><head><link rel="preload" as="image" href="https://raw.githubusercontent.com/webpageds/portodianrusdiana/main/Background%20Portofolio.png" fetchPriority="high"/><link rel="preload" as="image" href="https://raw.githubusercontent.com/webpageds/portodianrusdiana/main/Background%20Mobile.jpeg" media="(max-width: 700px)" fetchPriority="high"/></head><body>{children}</body></html>;
 }
