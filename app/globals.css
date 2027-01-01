@@ -114,3 +114,54 @@
  .ref-journey .ref-education-item>.education-logo{width:42px!important;height:42px!important;min-width:42px!important}
  .ref-journey .ref-education-item .education-logo img{width:42px!important;height:42px!important;max-width:42px!important;max-height:42px!important}
 }
+
+
+/* Education: normalize the visible logo canvas for every school */
+.ref-journey .education-logo,
+.ref-journey .ref-education-item .education-logo{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  flex:0 0 46px!important;
+  width:46px!important;
+  height:46px!important;
+  min-width:46px!important;
+  min-height:46px!important;
+  max-width:46px!important;
+  max-height:46px!important;
+  padding:0!important;
+  margin:0!important;
+  overflow:hidden!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+.ref-journey .education-logo img,
+.ref-journey .ref-education-item .education-logo img{
+  display:block!important;
+  flex:none!important;
+  width:36px!important;
+  height:36px!important;
+  min-width:36px!important;
+  min-height:36px!important;
+  max-width:36px!important;
+  max-height:36px!important;
+  margin:0 auto!important;
+  padding:0!important;
+  object-fit:contain!important;
+  object-position:center!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+}
+@media(max-width:600px){
+ .ref-journey .education-logo,.ref-journey .ref-education-item .education-logo{
+  flex-basis:42px!important;width:42px!important;height:42px!important;
+  min-width:42px!important;min-height:42px!important;max-width:42px!important;max-height:42px!important;
+ }
+ .ref-journey .education-logo img,.ref-journey .ref-education-item .education-logo img{
+  width:34px!important;height:34px!important;min-width:34px!important;min-height:34px!important;
+  max-width:34px!important;max-height:34px!important;
+ }
+}
