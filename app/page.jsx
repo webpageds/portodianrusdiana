@@ -5,7 +5,7 @@ import {ArrowDown,ArrowUpRight,BriefcaseBusiness,GraduationCap,Folder,Award,Book
 
 const nav=[["Home","#home"],["About","#about"],["Portfolio","#portfolio"],["Contact","#contact"]];
 const email="dianrusdiana1708@gmail.com";
-const links=[["LinkedIn","https://www.linkedin.com/in/dian-rusdiana-a84b1a279/",Linkedin],["GitHub","https://github.com/webpageds",Github],["Instagram","https://www.instagram.com/akuntansiunpamserang/",Instagram],["Email","mailto:"+email,Mail]];
+const links=[["LinkedIn","https://www.linkedin.com/in/dian-rusdiana-a84b1a279/",Linkedin],["GitHub","https://github.com/webpageds",Github],["Instagram","https://www.instagram.com/dianrusdiana__?utm_source=qr",Instagram],["Email","mailto:"+email,Mail]];
 const education=[["2023 — PRESENT","Universitas Pamulang","S1 Akuntansi"],["2020 — 2023","SMKN 8 Pandeglang","Akuntansi"],["2017 — 2020","SMPN 2 Mandalawangi",""],["2011 — 2017","MI Darul Huda Pasirkaweni",""]];
 const experience=[
 ["MAY 2026 — NOV 2026","PT. Maleo Edukasi Teknologi","Accounting & Finance","Menjalankan pekerjaan di bidang Accounting & Finance."],
